@@ -6,6 +6,6 @@
 | Parte | Secciones del enunciado | Qué hay que hacer | Puntos | Responsable |
 |---|---|---|---|---|
 | **1** | 1.1 y 1.2 | Preparar los datos de pobreza. Árbol con profundidad 3 y árbol sin límite | 4 | Cristian |
-| **2** | 1.3 y 1.4 | Random Forest base. GridSearch con accuracy y con recall, e interpretación | 5 | por definir |
+| **2** | 1.3 y 1.4 | Random Forest base. GridSearch con accuracy y con recall, e interpretación | 5 | Noelia|
 | **3** | 3.1 y 3.2 | Red convolucional con Fashion-MNIST | 6 | por definir |
 | **4** | 2.1 y 2.2 | California Housing: regresión lineal vs. red neuronal | 5 | Sandy |
